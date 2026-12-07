@@ -4,7 +4,7 @@
  *
  * - No WordPress CSS: block library, global styles (theme.json), layout and block-support CSS, emoji styles.
  * - No rewriting of the page HTML: curly quotes, smilies and extra image attributes are left out, so each
- *   Custom HTML block is printed exactly as it is stored.
+ *   Element block is printed exactly as it is stored.
  *
  * The block editor is not affected.
  *

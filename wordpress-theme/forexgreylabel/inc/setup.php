@@ -1,6 +1,6 @@
 <?php
 /**
- * Site setup: creates the 58 ForexGreyLabel pages (the HTML site's own markup in Custom HTML blocks) with their URLs, sets the home page
+ * Site setup: creates the 58 ForexGreyLabel pages (the HTML site's own markup, one Element block per HTML element) with their URLs, sets the home page
  * and pretty permalinks. Runs from Appearance > ForexGreyLabel Setup in small batches so it never times out.
  *
  * Safe to run again: pages that already exist at a URL are left alone unless "Replace pages" is ticked, and then
@@ -133,7 +133,7 @@ function fgl_setup_screen() {
 	?>
 	<div class="wrap">
 		<h1><?php esc_html_e( 'ForexGreyLabel Setup', 'forexgreylabel' ); ?></h1>
-		<p style="max-width:46rem;font-size:14px"><?php esc_html_e( 'This creates every page of the ForexGreyLabel website at the same addresses as the HTML site (for example /forex-grey-label/pricing/), with exactly the same HTML and design. Each section is a Custom HTML block: edit its text, links and images in the page editor and use Preview to check it. The header and footer are edited in Appearance > Editor > Patterns or Template Parts.', 'forexgreylabel' ); ?></p>
+		<p style="max-width:46rem;font-size:14px"><?php esc_html_e( 'This creates every page of the ForexGreyLabel website at the same addresses as the HTML site (for example /forex-grey-label/pricing/), with exactly the same HTML and design. Every heading, paragraph, link, button and image is its own block: click it in the page editor to change its text, or use the sidebar for its link, image, classes and other attributes. The header and footer are edited in Appearance > Editor > Patterns or Template Parts.', 'forexgreylabel' ); ?></p>
 		<p><strong><?php echo esc_html( sprintf( /* translators: 1: pages found, 2: total pages */ __( 'Pages found: %1$d of %2$d', 'forexgreylabel' ), $status['found'], $status['total'] ) ); ?></strong></p>
 		<form id="fgl-setup-form" style="margin-top:1.5rem">
 			<p><label><input type="checkbox" name="front" value="1" checked> <?php esc_html_e( 'Use the "Home" page as the front page', 'forexgreylabel' ); ?></label></p>

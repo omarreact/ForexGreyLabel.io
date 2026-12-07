@@ -3,8 +3,9 @@
  * ForexGreyLabel theme.
  *
  * The site looks exactly like the ForexGreyLabel.io HTML site because it uses the same files: the Tailwind CDN,
- * the same tailwind.config.js and app.js, and the same HTML markup (stored in Custom HTML blocks). The theme adds
- * no CSS of its own, and WordPress's own front-end CSS is switched off so it cannot change the design.
+ * the same tailwind.config.js and app.js, and the same HTML markup, stored as one Element block per HTML element
+ * (inc/element-block.php) so each element can be edited on its own. The theme adds no CSS of its own, and
+ * WordPress's own front-end CSS is switched off so it cannot change the design.
  *
  * @package forexgreylabel
  */
@@ -13,10 +14,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'FGL_VERSION', '2.0.0' );
+define( 'FGL_VERSION', '2.1.0' );
 define( 'FGL_DIR', get_template_directory() );
 
 require FGL_DIR . '/inc/no-wp-css.php';
+require FGL_DIR . '/inc/element-block.php';
 require FGL_DIR . '/inc/forms.php';
 require FGL_DIR . '/inc/seo.php';
 require FGL_DIR . '/inc/setup.php';
@@ -25,8 +27,8 @@ add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );
 	add_theme_support( 'responsive-embeds' );
 	add_theme_support( 'html5', array( 'search-form', 'gallery', 'caption', 'style', 'script' ) );
-	// Block editor only: the HTML site's fonts and Tailwind's output for its classes, so Custom HTML block
-	// previews look like the site. Never loaded on the site, which uses the Tailwind CDN.
+	// Block editor only: the HTML site's fonts and Tailwind's output for its classes, so Element blocks
+	// look like the site in the editor. Never loaded on the site, which uses the Tailwind CDN.
 	add_theme_support( 'editor-styles' );
 	add_editor_style( array(
 		'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Jost:wght@500;600;700&display=swap',

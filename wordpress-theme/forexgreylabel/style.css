@@ -2,8 +2,8 @@
 Theme Name: ForexGreyLabel
 Theme URI: https://www.forexgreylabel.io/
 Author: ForexGreyLabel.io
-Description: Block theme for ForexGreyLabel.io that looks exactly like the ForexGreyLabel.io HTML site: it uses the same Tailwind CDN, Tailwind config, app.js and HTML markup, and adds no CSS of its own. Every page section, the header and the footer are Custom HTML blocks you can edit in WordPress. Includes a one-click importer for all 58 pages.
-Version: 2.0.0
+Description: Block theme for ForexGreyLabel.io that looks exactly like the ForexGreyLabel.io HTML site: it uses the same Tailwind CDN, Tailwind config, app.js and HTML markup, and adds no CSS of its own. Every element of the pages, the header and the footer is its own block that you can select and edit in WordPress. Includes a one-click importer for all 58 pages.
+Version: 2.1.0
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
