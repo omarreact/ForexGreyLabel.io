@@ -578,7 +578,8 @@ ul.is-style-fgl-checks, .is-style-fgl-checks { list-style: none; padding-left: 0
 .fgl-slide .fgl-display a { color: inherit; text-decoration: none; }
 .fgl-slide__badge { display: inline-block; padding: .35rem 1rem; border-radius: 999px; background: color-mix(in srgb, var(--wp--preset--color--brand) 12%, transparent); border: 1px solid color-mix(in srgb, var(--wp--preset--color--brand) 35%, transparent); color: var(--wp--preset--color--accent) !important; font-size: .8125rem; font-weight: 600; }
 .fgl-slide + .fgl-slide { margin-top: 3rem; padding-top: 3rem; border-top: 1px dashed var(--fgl-line); }
-html.fgl-js .fgl-slider > .fgl-slide:not(:first-child) { display: none; }
+/* Until theme.js has built the slider, show only the first slide (no flash of the others). */
+html.fgl-js .fgl-slider:not(.is-ready) > .fgl-slide:not(:first-child) { display: none; }
 .fgl-slider.is-ready > .fgl-slide { display: none; margin: 0; padding: 0; border: 0; }
 .fgl-slider.is-ready > .fgl-slide.is-active { display: block; animation: fgl-fade .8s var(--fgl-ease) both; }
 .fgl-slider__nav { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 2.5rem; }
