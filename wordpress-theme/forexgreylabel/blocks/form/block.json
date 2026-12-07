@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "forexgreylabel/form",
+	"title": "Enquiry Form",
+	"category": "widgets",
+	"icon": "feedback",
+	"description": "Quote request, contact or newsletter form. Submissions are emailed to the address you choose.",
+	"keywords": [ "form", "contact", "quote", "subscribe", "newsletter" ],
+	"textdomain": "forexgreylabel",
+	"attributes": {
+		"formType": { "type": "string", "enum": [ "quote", "contact", "subscribe" ], "default": "contact" },
+		"title": { "type": "string", "default": "" },
+		"submitLabel": { "type": "string", "default": "" },
+		"successMessage": { "type": "string", "default": "" },
+		"recipient": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false },
+	"editorScript": "fgl-editor-blocks",
+	"render": "file:./render.php"
+}

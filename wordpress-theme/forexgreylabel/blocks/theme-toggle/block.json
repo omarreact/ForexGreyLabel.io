@@ -1,0 +1,14 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "forexgreylabel/theme-toggle",
+	"title": "Theme Toggle",
+	"category": "theme",
+	"icon": "lightbulb",
+	"description": "A button that switches the site between the dark and light colour modes.",
+	"keywords": [ "dark", "light", "mode", "colour" ],
+	"textdomain": "forexgreylabel",
+	"supports": { "html": false, "reusable": false },
+	"editorScript": "fgl-editor-blocks",
+	"render": "file:./render.php"
+}

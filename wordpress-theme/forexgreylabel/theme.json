@@ -1,0 +1,109 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "useRootPaddingAwareAlignments": true,
+    "layout": {
+      "contentSize": "820px",
+      "wideSize": "1280px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "defaultDuotone": false,
+      "custom": true,
+      "customGradient": true,
+      "palette": [
+        { "slug": "base", "name": "Page background", "color": "#111313" },
+        { "slug": "surface", "name": "Alternate section", "color": "#171919" },
+        { "slug": "card", "name": "Card", "color": "#1E2020" },
+        { "slug": "contrast", "name": "Text", "color": "#FFFFFF" },
+        { "slug": "accent", "name": "Green text", "color": "#14FF99" },
+        { "slug": "highlight", "name": "Lime text", "color": "#DAFF47" },
+        { "slug": "brand", "name": "Brand green", "color": "#14FF99" },
+        { "slug": "lime", "name": "Lime", "color": "#DAFF47" },
+        { "slug": "on-brand", "name": "Text on green", "color": "#111313" }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        { "slug": "inter", "name": "Inter", "fontFamily": "Inter, system-ui, sans-serif" },
+        { "slug": "jost", "name": "Jost", "fontFamily": "Jost, system-ui, sans-serif" }
+      ],
+      "fontSizes": [
+        { "slug": "small", "name": "Small", "size": "0.875rem", "fluid": false },
+        { "slug": "medium", "name": "Body", "size": "0.9375rem", "fluid": false },
+        { "slug": "large", "name": "Large", "size": "1.125rem", "fluid": false },
+        { "slug": "x-large", "name": "Card title", "size": "1.25rem", "fluid": false },
+        { "slug": "xx-large", "name": "Section title", "size": "clamp(1.875rem, 1.4rem + 1.6vw, 2.5rem)", "fluid": false },
+        { "slug": "huge", "name": "Hero title", "size": "clamp(2.25rem, 1.6rem + 2.4vw, 3.5rem)", "fluid": false }
+      ]
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "units": ["px", "rem", "em", "%", "vw", "vh"],
+      "spacingSizes": [
+        { "slug": "20", "name": "XS", "size": "0.5rem" },
+        { "slug": "30", "name": "S", "size": "1rem" },
+        { "slug": "40", "name": "M", "size": "1.5rem" },
+        { "slug": "50", "name": "L", "size": "2.5rem" },
+        { "slug": "60", "name": "XL", "size": "clamp(3rem, 2rem + 3vw, 6rem)" }
+      ]
+    },
+    "shadow": { "defaultPresets": false }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|base",
+      "text": "color-mix(in srgb, var(--wp--preset--color--contrast) 80%, transparent)"
+    },
+    "spacing": {
+      "blockGap": "1rem",
+      "padding": { "left": "1rem", "right": "1rem" }
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|inter",
+      "fontSize": "var:preset|font-size|medium",
+      "lineHeight": "1.65"
+    },
+    "elements": {
+      "heading": {
+        "color": { "text": "var:preset|color|contrast" },
+        "typography": { "fontFamily": "var:preset|font-family|jost", "fontWeight": "600", "lineHeight": "1.2" }
+      },
+      "h1": { "typography": { "fontSize": "var:preset|font-size|huge", "lineHeight": "1.2" } },
+      "h2": { "typography": { "fontSize": "var:preset|font-size|xx-large" } },
+      "h3": { "typography": { "fontSize": "var:preset|font-size|x-large" } },
+      "link": {
+        "color": { "text": "var:preset|color|accent" },
+        "typography": { "textDecoration": "none" },
+        ":hover": { "color": { "text": "var:preset|color|highlight" } }
+      },
+      "button": {
+        "color": { "background": "var:preset|color|lime", "text": "var:preset|color|on-brand" },
+        "border": { "radius": "6px" },
+        "spacing": { "padding": { "top": "0.75rem", "bottom": "0.75rem", "left": "1.5rem", "right": "1.5rem" } },
+        "typography": { "fontSize": "0.875rem", "fontWeight": "600" },
+        ":hover": { "color": { "background": "var:preset|color|brand", "text": "var:preset|color|on-brand" } }
+      }
+    },
+    "blocks": {
+      "core/navigation": {
+        "typography": { "fontSize": "0.875rem", "fontWeight": "500" }
+      },
+      "core/separator": {
+        "color": { "text": "color-mix(in srgb, var(--wp--preset--color--contrast) 12%, transparent)" }
+      }
+    }
+  },
+  "templateParts": [
+    { "name": "header", "title": "Header", "area": "header" },
+    { "name": "footer", "title": "Footer", "area": "footer" }
+  ],
+  "customTemplates": [
+    { "name": "page-banner", "title": "Page with title banner", "postTypes": ["page"] }
+  ]
+}
