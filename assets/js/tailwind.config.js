@@ -27,6 +27,10 @@ tailwind.config = {
         'fade-up': { from: { opacity: '0', transform: 'translateY(24px)' }, to: { opacity: '1', transform: 'none' } },
         'zoom-out': { from: { transform: 'scale(1.12)' }, to: { transform: 'scale(1)' } },
         float: { '0%, 100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-14px)' } },
+        // Banner background: candles rise and fall in a wave, star outlines draw themselves, sparkles twinkle.
+        candle: { '0%, 100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-18px)' } },
+        draw: { '0%, 100%': { strokeDashoffset: '100' }, '50%': { strokeDashoffset: '0' } },
+        twinkle: { '0%, 100%': { opacity: '.25', transform: 'scale(.6)' }, '50%': { opacity: '1', transform: 'scale(1)' } },
       },
       animation: {
         marquee: 'marquee 40s linear infinite',
@@ -34,6 +38,10 @@ tailwind.config = {
         'zoom-out': 'zoom-out 7s ease-out both',
         float: 'float 6s ease-in-out infinite',
         'spin-slow': 'spin 14s linear infinite',
+        'spin-slower': 'spin 24s linear infinite',
+        candle: 'candle 4.2s ease-in-out infinite',
+        draw: 'draw 4s ease-in-out infinite',
+        twinkle: 'twinkle 3s ease-in-out infinite',
       },
     },
   },
