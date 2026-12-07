@@ -5,8 +5,8 @@
     "appearanceTools": true,
     "useRootPaddingAwareAlignments": true,
     "layout": {
-      "contentSize": "820px",
-      "wideSize": "1280px"
+      "contentSize": "100%",
+      "wideSize": "100%"
     },
     "color": {
       "defaultPalette": false,

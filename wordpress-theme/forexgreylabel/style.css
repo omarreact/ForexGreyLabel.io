@@ -545,7 +545,7 @@ ul.is-style-fgl-checks, .is-style-fgl-checks { list-style: none; padding-left: 0
 .fgl-tight a:hover { color: var(--wp--preset--color--accent); }
 
 /* Legal pages */
-.fgl-legal { max-width: 56rem; margin-inline: auto; padding: clamp(1.5rem, 5vw, 3rem) !important; }
+.fgl-legal { padding: clamp(1.5rem, 5vw, 3rem) !important; }
 .fgl-legal h2 { font-size: var(--wp--preset--font-size--xx-large); margin-top: 3rem; color: var(--wp--preset--color--contrast); }
 .fgl-legal h3 { font-size: var(--wp--preset--font-size--large); margin-top: 2rem; color: var(--wp--preset--color--contrast); }
 .fgl-legal:hover { transform: none; box-shadow: none; }
@@ -554,7 +554,7 @@ ul.is-style-fgl-checks, .is-style-fgl-checks { list-style: none; padding-left: 0
    Heroes
    ------------------------------------------------------------------------- */
 .fgl-hero h1 { font-size: var(--wp--preset--font-size--huge); color: var(--wp--preset--color--contrast); }
-.fgl-hero__content { max-width: 56rem; margin-inline: auto; }
+.fgl-hero__content { margin-inline: auto; }
 .fgl-hero__content > * + * { margin-top: 1.25rem; }
 .fgl-hero__content .wp-block-buttons { margin-top: 2rem; }
 .wp-block-cover.fgl-hero--banner { min-height: 22rem !important; padding: 7rem 1rem 4.5rem !important; }
