@@ -70,7 +70,7 @@ function fgl_meta_tags() {
 	echo '<meta property="og:title" content="' . esc_attr( $title ) . '">' . "\n";
 	echo '<meta property="og:url" content="' . esc_url( get_permalink( $id ) ) . '">' . "\n";
 	echo '<meta property="og:site_name" content="' . esc_attr( get_bloginfo( 'name' ) ) . '">' . "\n";
-	$image = has_post_thumbnail( $id ) ? get_the_post_thumbnail_url( $id, 'large' ) : get_theme_file_uri( 'screenshot.png' );
+	$image = has_post_thumbnail( $id ) ? get_the_post_thumbnail_url( $id, 'large' ) : get_theme_file_uri( 'assets/img/brand/forexgreylabel-banner.jpg' );
 	echo '<meta property="og:image" content="' . esc_url( $image ) . '">' . "\n";
 	echo '<meta name="twitter:card" content="summary_large_image">' . "\n";
 }

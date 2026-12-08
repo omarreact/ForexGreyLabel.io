@@ -55,7 +55,11 @@ add_filter( 'body_class', function ( $classes ) {
 /** Head of the HTML site: theme colour, icon, fonts, the Tailwind CDN and its config. */
 add_action( 'wp_head', function () {
 	echo '<meta name="theme-color" content="#111313">' . "\n";
-	echo '<link rel="icon" href="' . esc_url( get_theme_file_uri( 'assets/img/favicon.svg' ) ) . '" type="image/svg+xml">' . "\n";
+	// A site icon chosen in Settings > General wins; otherwise the theme's brand icon.
+	if ( ! has_site_icon() ) {
+		echo '<link rel="icon" href="' . esc_url( get_theme_file_uri( 'assets/img/brand/favicon-32.png' ) ) . '" sizes="32x32" type="image/png">' . "\n";
+		echo '<link rel="apple-touch-icon" href="' . esc_url( get_theme_file_uri( 'assets/img/brand/apple-touch-icon.png' ) ) . '">' . "\n";
+	}
 	echo '<link rel="preconnect" href="https://fonts.googleapis.com">' . "\n";
 	echo '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' . "\n";
 }, 2 );
