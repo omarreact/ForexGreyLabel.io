@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'FGL_VERSION', '2.1.0' );
+define( 'FGL_VERSION', '2.1.1' );
 define( 'FGL_DIR', get_template_directory() );
 
 require FGL_DIR . '/inc/no-wp-css.php';

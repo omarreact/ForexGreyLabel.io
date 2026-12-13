@@ -53,3 +53,28 @@
       });
   }, true); // capture: read the fields before app.js clears the form
 })();
+
+/* Sitemap page: the filter box, as on the HTML site's /sitemap/ page. */
+(() => {
+  const input = document.querySelector('[data-sm-filter]');
+  if (!input) return;
+  const cols = document.querySelectorAll('.sm-col');
+  const status = document.querySelector('[data-sm-status]');
+  const empty = document.querySelector('[data-sm-empty]');
+  const total = document.querySelectorAll('.sm-list li').length;
+  input.addEventListener('input', () => {
+    const q = input.value.trim().toLowerCase();
+    let shown = 0;
+    cols.forEach(col => {
+      let n = 0;
+      col.querySelectorAll('li').forEach(li => {
+        const ok = !q || li.textContent.toLowerCase().includes(q);
+        li.hidden = !ok;
+        if (ok) { n++; shown++; }
+      });
+      col.hidden = !n;
+    });
+    if (status) status.textContent = q ? shown + ' of ' + total + ' pages' : '';
+    if (empty) empty.hidden = !!shown || !q;
+  });
+})();
