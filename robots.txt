@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.forexgreylabel.io/sitemap.xml
+Sitemap: https://forexgl.vercel.app/sitemap.xml
